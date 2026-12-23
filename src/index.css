@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0a1628;
+}
+
+::selection {
+  background: #22d3ee;
+  color: #050b14;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a1628;
+}
+::-webkit-scrollbar-thumb {
+  background: #123049;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1b4262;
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(18, 48, 73, 0.55) 0%, rgba(10, 22, 40, 0.55) 100%);
+  border: 1px solid rgba(94, 234, 212, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-strong {
+  background: linear-gradient(180deg, rgba(18, 48, 73, 0.75) 0%, rgba(10, 22, 40, 0.75) 100%);
+  border: 1px solid rgba(94, 234, 212, 0.16);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.text-gradient-aqua {
+  background: linear-gradient(90deg, #5eead4 0%, #22d3ee 55%, #0ea5a4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
